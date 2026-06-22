@@ -1,0 +1,1 @@
+# Expense Tracker Application\nOpen in IntelliJ and run ExpenseTrackerApplication.java
